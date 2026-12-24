@@ -16,7 +16,7 @@ timezone: Europe/Madrid
 
 title: Hegociv | Blog # the main title
 
-tagline: Junior Pentester | eCPPTv3 | eJPTv2 | ASIR | SMR | Multiple Hacking Certifications | CTF Player | Self-taught # it will display as the subtitle
+tagline: Specialist Pentester | CPTS | eCPPTv3 | eJPTv2 | CTF Player | Self-taught # it will display as the subtitle
 
 description: >- # used by seo meta and the atom feed
   Mi página web donde subo diferentes cosas como apuntes, resolución de máquinas, consejos, experiencias y muchas cosas más
@@ -98,7 +98,8 @@ theme_mode: dark # [light | dark]
 cdn:
 
 # the avatar on sidebar, support local or CORS resources
-avatar: https://wallpapers.com/images/hd/butterfly-tomioka-kimetsu-no-yaiba-hashira-k99vagou88s2epx5.jpg
+#avatar: https://wallpapers.com/images/hd/butterfly-tomioka-kimetsu-no-yaiba-hashira-k99vagou88s2epx5.jpg
+avatar: /assets/img/profile/solo-leveling-profile.jpg
 
 # The URL of the site-wide social preview image used in SEO `og:image` meta tag.
 # It can be overridden by a customized `page.image` in front matter.
