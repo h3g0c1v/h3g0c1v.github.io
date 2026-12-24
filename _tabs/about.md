@@ -14,7 +14,7 @@ order: 4
 
 📫 ¿Cómo localizarme? Puedes contactar conmigo en cualquiera de los siguientes enlaces sociales 👇.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](www.linkedin.com/in/hector-civantos-cid)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hector-civantos-cid)
 [![Github](https://img.shields.io/badge/Github-000?style=rounded-square&logo=Github&logoColor=white&link=https://github.com/h3g0c1v)](https://github.com/h3g0c1v)
 
 # 💻 Tecnologías que he hackeado y/o usado:
