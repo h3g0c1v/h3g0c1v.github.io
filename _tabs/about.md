@@ -4,17 +4,17 @@ icon: fas fa-info-circle
 order: 4
 ---
 
-👋 Aka. Hegociv | Junior Pentester | eCPPTv3 | eJPTv2 | ASIR | SMR | CTF Player | Múltiples Certificaciones de Hacking<br>
+👋 Aka. Hegociv | Specialist Pentester | CPTS | eCPPTv3 | eJPTv2 | CTF Player | Self-taught<br>
 📚 ¿Por qué este blog? Porque, me gustaría colaborar en la comunidad de ciberseguridad ....<br>
-👀 Me interesa trabajar en un Red Team en el departamento de ciberseguridad ....<br>
-🌱 Actualmente estoy aprendiendo todo tipo de cosas para ampliar mis conocimientos ...<br>
+👀 Mi pasión es la ciberseguridad (sobre todo el pentesting)....<br>
+🌱 En constante aprendizaje y siempre disponible para ampliar mis conocimientos ...<br>
 ⚡ Me encanta romper sistemas (legalmente por supuesto) ...<br>
 
 ## 🌐 Redes sociales
 
 📫 ¿Cómo localizarme? Puedes contactar conmigo en cualquiera de los siguientes enlaces sociales 👇.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/h%C3%A9ctor-civantos-cid-aka-hegociv-5ab997212/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](www.linkedin.com/in/hector-civantos-cid)
 [![Github](https://img.shields.io/badge/Github-000?style=rounded-square&logo=Github&logoColor=white&link=https://github.com/h3g0c1v)](https://github.com/h3g0c1v)
 
 # 💻 Tecnologías que he hackeado y/o usado:
