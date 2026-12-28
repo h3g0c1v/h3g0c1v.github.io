@@ -147,6 +147,7 @@ La primera recomendación es **volver sobre el itinerario**. No se trata de repe
 Recursos complementarios que pueden ayudarte, sin sustituir al itinerario:
 
 - Las **máquinas del track del CPTS** de HTB, ideales para consolidar técnicas concretas.
+- Este **[excel que he preparado](https://docs.google.com/spreadsheets/d/1W8MXfDbTfQHFZ5XRMAKMysSBwvOpXuUS/edit?gid=2027153910#gid=2027153910)** con la recopilación de las máquinas que realicé durante la preparación.
 - **[PortSwigger Web Security Academy](https://portswigger.net/web-security/all-labs)** y sus laboratorios, si quieres reforzar tus conocimientos sobre SQL Injection, XSS, Command Injection, File Upload o File Inclusion. Aunque el contenido del *Penetration Tester Job Role Path* es más que suficiente para afrontar el examen, estos laboratorios son un buen recurso complementario si necesitas afianzar algún concepto o adquirir mayor soltura en la explotación de vulnerabilidades web. 
 - Los laboratorios **Pro Labs** de HTB, especialmente aquellos centrados en Active Directory, son un recurso que otros profesionales recomiendan para practicar cadenas de ataque en redes más grandes y complejas. En mi caso, no fue necesario realizarlos para superar el examen, por lo que no los considero imprescindibles para la preparación del CPTS. También hay que tener en cuenta que son laboratorios de pago y que suponen un coste adicional al de la propia certificación.
 - Walkthroughs de **IppSec** y otros creadores de contenido, siempre que los uses para estudiar después de haberlo intentado tú, no como atajo.
